@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { SCENES } from './scenes.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -136,7 +137,14 @@ ${INSET_PINS.map((p) => pin(p, INSET, 5.2, 4.0, 4.5)).join('')}
 
 const template = readFileSync(join(here, 'page.template.html'), 'utf8');
 if (!template.includes('{{MAP_SVG}}') || !template.includes('{{INSET_SVG}}')) throw new Error('page.template.html is missing a map placeholder');
-writeFileSync(join(here, 'page.html'), template.replace('{{MAP_SVG}}', worldSvg).replace('{{INSET_SVG}}', insetSvg));
-console.log('page.html written: world map, detail inset, 12 pins');
+
+// Swap the template's placeholder scene art for the twelve 300x70 scenes, in
+// card order, so the 240x70 card bands crop rather than stretch the artwork.
+let sceneIndex = 0;
+let page = template.replace(/<div class="card-scene">[\s\S]*?<\/div>/g, () => `<div class="card-scene">${SCENES[sceneIndex++]}</div>`);
+if (sceneIndex !== SCENES.length) throw new Error(`expected ${SCENES.length} card scenes, replaced ${sceneIndex}`);
+page = page.replace('{{MAP_SVG}}', worldSvg).replace('{{INSET_SVG}}', insetSvg);
+writeFileSync(join(here, 'page.html'), page);
+console.log('page.html written: world map, detail inset, 12 pins, 12 scenes');
 
 
