@@ -28,7 +28,7 @@ const LAND = [
   [[-45,60],[-25,68],[-20,76],[-35,82],[-55,80],[-60,70],[-45,60]],
 ];
 
-// The 14 card pins. `detail` pins are separated out into the inset.
+// The 12 card pins. `detail` pins are separated out into the inset.
 const PINS = [
   { n: 1, lon: 56.3, lat: 26.6, detail: true },
   { n: 2, lon: 30.5, lat: 50.45, detail: true },
@@ -42,8 +42,6 @@ const PINS = [
   { n: 10, lon: 54.6, lat: 24.5, detail: true },
   { n: 11, lon: -30, lat: -5 },
   { n: 12, lon: -122.1, lat: 37.4, dx: -20, dy: -10 },
-  { n: 13, lon: 104.1, lat: 30.6 },
-  { n: 14, lon: 35.5, lat: 33.9, detail: true },
 ];
 
 // Inset pins carry hand-placed offsets because Jerusalem and Beirut are
@@ -54,7 +52,6 @@ const INSET_PINS = [
   { n: 4, lon: 35.2, lat: 31.8, dx: -12, dy: 10 },
   { n: 7, lon: 77.2, lat: 28.6, dx: -8, dy: 14 },
   { n: 10, lon: 54.6, lat: 24.5, dx: 14, dy: 10 },
-  { n: 14, lon: 35.5, lat: 33.9, dx: 12, dy: -6 },
 ];
 
 const WORLD = { w: 350, h: 150, lon0: -180, lon1: 180, lat0: 74, lat1: -56 };
@@ -140,4 +137,6 @@ ${INSET_PINS.map((p) => pin(p, INSET, 5.2, 4.0, 4.5)).join('')}
 const template = readFileSync(join(here, 'page.template.html'), 'utf8');
 if (!template.includes('{{MAP_SVG}}') || !template.includes('{{INSET_SVG}}')) throw new Error('page.template.html is missing a map placeholder');
 writeFileSync(join(here, 'page.html'), template.replace('{{MAP_SVG}}', worldSvg).replace('{{INSET_SVG}}', insetSvg));
-console.log('page.html written: world map, detail inset, 14 pins');
+console.log('page.html written: world map, detail inset, 12 pins');
+
+
