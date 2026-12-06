@@ -43,7 +43,7 @@ h1{font:700 55px/.84 Cambria,Georgia,'Times New Roman',serif;letter-spacing:-2px
 .regions .r{display:flex;align-items:center;gap:3px}
 .regions b{font-size:8px}
 .regions .dot{width:5px;height:5px;display:inline-block}
-.band{display:grid;grid-template-columns:1.52fr 1fr;background:var(--navy);color:var(--paper);flex:none;height:60px;border-top:3px solid var(--red)}
+.band{display:grid;grid-template-columns:1.52fr 1fr;background:var(--navy);color:var(--paper);flex:none;height:56px;border-top:3px solid var(--red)}
 .metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:#33405a}
 .metric{background:var(--navy);padding:4px 5px 3px;min-width:0}
 .metric b{display:block;font:700 19px/.95 Cambria,Georgia,serif;color:#fff;letter-spacing:-.4px;white-space:nowrap}
@@ -52,10 +52,10 @@ h1{font:700 55px/.84 Cambria,Georgia,'Times New Roman',serif;letter-spacing:-2px
 .tl-head{font:700 5.8px/1 'Segoe UI';letter-spacing:1.4px;color:#e8c98f;text-transform:uppercase;margin-bottom:2px}
 .tl-row{display:flex;gap:5px;font:400 6.35px/1.17 'Segoe UI';color:#ded6c5;padding:.3px 0}
 .tl-row b{color:#e8a83e;font-weight:700;width:27px;flex:none;font-variant-numeric:tabular-nums}
-.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;height:180px;flex:none}
+.heroes{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;height:160px;flex:none}
 .hero{background:rgba(255,255,255,.32);border:1px solid var(--ink);border-top:3px solid var(--field,var(--ink));display:flex;flex-direction:column;min-width:0}
-.hero-img{height:74px;border-bottom:1px solid var(--ink);overflow:hidden;background:#111;flex:none}
-.hero-img svg{display:block;width:100%;height:74px}
+.hero-img{height:76px;border-bottom:1px solid var(--ink);overflow:hidden;background:#111;flex:none}
+.hero-img svg{display:block;width:100%;height:76px}
 .hero-body{padding:4px 7px 4px;flex:1;display:flex;flex-direction:column;min-height:0}
 .meta{display:flex;align-items:center;gap:5px;font:700 6.2px/1 'Segoe UI';letter-spacing:.75px;text-transform:uppercase;min-height:12px;white-space:nowrap}
 .pin{width:12px;height:12px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:700 7px/1 'Segoe UI';letter-spacing:0;flex:none}
@@ -88,11 +88,11 @@ h2{font:700 18.4px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.2px;marg
 .hero-body p{font:400 8px/1.15 'Segoe UI';margin:0;color:#242424}
 .why{margin-top:auto;padding-top:2px;border-top:1px solid var(--line);font:600 6.6px/1.15 'Segoe UI';color:#2e2e2e;display:block}
 .why b{color:var(--red);letter-spacing:.6px;font-size:5.8px}
-.compact{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:7px;height:374px;flex:none}
+.compact{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:136px;gap:7px;height:422px;flex:none}
 .card{grid-column:span 3;background:rgba(255,255,255,.32);border:1px solid var(--ink);border-top:3px solid var(--field,var(--ink));display:flex;flex-direction:column;min-width:0;overflow:hidden}
-.card:nth-last-child(-n+3){grid-column:span 4}
-.card-scene{height:33px;border-bottom:1px solid var(--ink);flex:none;overflow:hidden;background:#222}
-.card-scene svg{display:block;width:100%;height:33px}
+
+.card-scene{height:50px;border-bottom:1px solid var(--ink);flex:none;overflow:hidden;background:#222}
+.card-scene svg{display:block;width:100%;height:50px}
 .card-body{padding:3px 6px 3px;flex:1;display:flex;flex-direction:column;min-height:0}
 .card .meta{min-height:11px;font-size:5.7px;gap:4px}
 .card .pin{width:11px;height:11px;font-size:6.4px}
@@ -102,7 +102,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 .card p{font:400 7.5px/1.14 'Segoe UI';margin:0;color:#292929}
 .card .why{margin-top:auto;padding-top:1.5px;font-size:6.3px;line-height:1.1}
 .card .why b{font-size:5.3px}
-.lower{display:grid;grid-template-columns:350px 1fr;gap:7px;height:190px;flex:none}
+.lower{display:grid;grid-template-columns:350px 1fr;gap:7px;height:164px;flex:none}
 .map-panel{border:1px solid var(--ink);padding:5px 6px 3px;display:flex;flex-direction:column;min-height:0}
 .map-head{font:700 6.8px/1 'Segoe UI';letter-spacing:1.5px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:3px;text-transform:uppercase}
 .map-head span:last-child{color:var(--red);letter-spacing:1px;font-size:5.8px}
@@ -120,10 +120,10 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 .also-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 8px;flex:1;min-height:0;padding-top:1px}
 .also-item{display:flex;gap:4px;padding:1.45px 0;border-bottom:1px dotted #c5bda9;min-height:0}
 .also-item .dot{width:3.4px;height:3.4px;margin-top:2.5px;flex:none;background:var(--field,var(--ink))}
-.also-item p{font:400 6.7px/1.08 'Segoe UI';margin:0;color:#242424}
+.also-item p{font:400 6.6px/1.06 'Segoe UI';margin:0;color:#242424}
 .also-item b{font-weight:700;text-transform:uppercase;letter-spacing:.15px;font-size:6.5px}
 .also-item i{font-style:normal;color:#8a8274;font-size:5.6px;white-space:nowrap}
-.footer{border-top:2px solid var(--ink);border-bottom:2px solid var(--red);padding:2px 0 2px;display:grid;grid-template-columns:1.55fr 1fr;gap:10px;font:400 6.4px/1.18 'Segoe UI';color:#4f493e;flex:none;height:44px;overflow:hidden}
+.footer{border-top:2px solid var(--ink);border-bottom:2px solid var(--red);padding:2px 0 2px;display:grid;grid-template-columns:1.55fr 1fr;gap:10px;font:400 6.1px/1.16 'Segoe UI';color:#4f493e;flex:none;height:40px;overflow:hidden}
 .footer b{color:var(--ink)}
 .footer .right{text-align:right}
 </style>
@@ -146,7 +146,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
       <h1>SUNDAY 6 DECEMBER 2026</h1>
     </div>
     <div class="badge">
-      <div class="badge-num">38 <span>STORIES</span></div>
+      <div class="badge-num">36 <span>STORIES</span></div>
       <div class="badge-sub">8 REGIONS / 14 FIELDS</div>
     </div>
   </header>
@@ -158,11 +158,11 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
   <div class="regions">
     <span class="lbl">REGIONS</span>
     <span class="r"><i class="dot" style="background:var(--blue)"></i>EUROPE <b>5</b></span>
-    <span class="r"><i class="dot" style="background:var(--red)"></i>MIDDLE EAST <b>11</b></span>
+    <span class="r"><i class="dot" style="background:var(--red)"></i>MIDDLE EAST <b>10</b></span>
     <span class="r"><i class="dot" style="background:var(--amber)"></i>AFRICA <b>3</b></span>
     <span class="r"><i class="dot" style="background:var(--purple)"></i>ASIA <b>8</b></span>
     <span class="r"><i class="dot" style="background:var(--teal)"></i>OCEANIA <b>3</b></span>
-    <span class="r"><i class="dot" style="background:var(--green)"></i>NORTH AMERICA <b>4</b></span>
+    <span class="r"><i class="dot" style="background:var(--green)"></i>NORTH AMERICA <b>3</b></span>
     <span class="r"><i class="dot" style="background:var(--rose)"></i>SOUTH AMERICA <b>1</b></span>
     <span class="r"><i class="dot" style="background:var(--slate)"></i>GLOBAL <b>3</b></span>
   </div>
@@ -239,52 +239,6 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
       </div>
     </article>
 
-    <article class="hero" style="--field:var(--red)">
-      <div class="hero-img">
-        <svg viewBox="0 0 328 74" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="usky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1222"/><stop offset=".7" stop-color="#1b2a45"/><stop offset="1" stop-color="#51302a"/></linearGradient>
-            <radialGradient id="uglow"><stop offset="0" stop-color="#ff8a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient>
-          </defs>
-          <rect width="328" height="74" fill="url(#usky)"/>
-          <circle cx="236" cy="45" r="34" fill="url(#uglow)"/>
-          <g fill="#0c111a">
-            <rect x="4" y="42" width="18" height="24"/><rect x="24" y="35" width="14" height="31"/><rect x="40" y="46" width="20" height="20"/><rect x="62" y="38" width="12" height="28"/><rect x="76" y="48" width="22" height="18"/><rect x="100" y="40" width="16" height="26"/><rect x="118" y="50" width="18" height="16"/><rect x="138" y="43" width="12" height="23"/>
-          </g>
-          <g fill="#e8c98f" opacity=".7">
-            <rect x="27" y="40" width="2" height="3"/><rect x="46" y="50" width="2" height="3"/><rect x="66" y="43" width="2" height="3"/><rect x="82" y="53" width="2" height="3"/><rect x="104" y="45" width="2" height="3"/><rect x="123" y="55" width="2" height="3"/><rect x="141" y="48" width="2" height="3"/>
-          </g>
-          <path d="M0 8 L120 40" stroke="#ffb347" stroke-width="2.2"/>
-          <path d="M0 8 L120 40" stroke="#ffe0a3" stroke-width=".8"/>
-          <circle cx="121" cy="40" r="5" fill="#ff5a0a" opacity=".9"/>
-          <circle cx="121" cy="40" r="2" fill="#ffe08a"/>
-          <path d="M121 34 l2 4 4 1 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 -1z" fill="#ffd166"/>
-          <g transform="translate(252,48)">
-            <path d="M-10 16 L0 -10 L10 16Z" fill="#2f7d4f"/>
-            <path d="M-8 10 L0 -12 L8 10Z" fill="#3f9a63"/>
-            <path d="M-6 4 L0 -14 L6 4Z" fill="#54b57a"/>
-            <rect x="-2" y="16" width="4" height="5" fill="#7a4a26"/>
-            <circle cx="0" cy="-16" r="2" fill="#ffd700"/>
-          </g>
-          <g transform="translate(272,38)">
-            <circle r="3" fill="#ff5a0a"/><circle r="1.2" fill="#ffe08a"/>
-            <path d="M-6 2 l-3 3 M6 2 l3 3 M-6 -2 l-3 -3 M6 -2 l3 -3" stroke="#ffb347" stroke-width=".8"/>
-          </g>
-          <g fill="#e8e2d4" opacity=".55">
-            <circle cx="20" cy="12" r=".8"/><circle cx="44" cy="7" r=".6"/><circle cx="68" cy="18" r=".7"/><circle cx="96" cy="9" r=".6"/><circle cx="150" cy="14" r=".7"/><circle cx="174" cy="6" r=".5"/><circle cx="210" cy="16" r=".6"/><circle cx="246" cy="10" r=".5"/><circle cx="300" cy="18" r=".7"/><circle cx="316" cy="8" r=".5"/>
-          </g>
-          <text x="8" y="11" fill="#f2e6d2" font-family="Segoe UI, Arial" font-size="4.8" font-weight="700" letter-spacing="1.4">KYIV · 50.4N 30.5E</text>
-          <text x="8" y="71" fill="#ffce8a" font-family="Segoe UI, Arial" font-size="4.2" font-weight="700" letter-spacing=".9">BALLISTIC MISSILES AND A DRONE BY A CHRISTMAS TREE</text>
-        </svg>
-      </div>
-      <div class="hero-body">
-        <div class="meta"><span class="pin">2</span><span class="cc"><i class="flag ua"></i><b>UKRAINE</b> · WAR</span><span class="status confirmed">CONFIRMED</span><span class="src">Kyiv officials, AFP</span></div>
-        <h2>Kyiv hit; a Christmas tree drone strike</h2>
-        <p>Overnight ballistic missiles killed two and wounded at least 11 in Kyiv. A drone exploded beside a Zaporizhzhia Christmas tree, hurting five, including a toddler.</p>
-        <div class="why"><b>WHY IT MATTERS</b> Russia's winter air war is deepening.</div>
-      </div>
-    </article>
-
     <article class="hero" style="--field:var(--purple)">
       <div class="hero-img">
         <svg viewBox="0 0 328 74" preserveAspectRatio="none" aria-hidden="true">
@@ -326,11 +280,38 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
   </section>
 
-  <section class="compact">
+  <section class="compact">    <article class="card" style="--field:var(--red)">
+      <div class="card-scene">
+        <svg viewBox="0 0 300 50" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="ucsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1222"/><stop offset=".7" stop-color="#1b2a45"/><stop offset="1" stop-color="#51302a"/></linearGradient>
+            <radialGradient id="uglow"><stop offset="0" stop-color="#ff8a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="300" height="50" fill="url(#ucsky)"/>
+          <circle cx="210" cy="30" r="28" fill="url(#uglow)"/>
+          <g fill="#0c111a">
+            <rect x="4" y="28" width="16" height="22"/><rect x="22" y="22" width="12" height="28"/><rect x="36" y="31" width="18" height="19"/><rect x="56" y="24" width="10" height="26"/><rect x="68" y="33" width="20" height="17"/><rect x="90" y="26" width="14" height="24"/><rect x="106" y="34" width="16" height="16"/><rect x="124" y="29" width="10" height="21"/>
+          </g>
+          <g fill="#e8c98f" opacity=".7"><rect x="25" y="26" width="2" height="3"/><rect x="42" y="35" width="2" height="3"/><rect x="60" y="29" width="2" height="3"/><rect x="74" y="37" width="2" height="3"/><rect x="94" y="31" width="2" height="3"/><rect x="110" y="38" width="2" height="3"/><rect x="127" y="34" width="2" height="3"/></g>
+          <path d="M0 4 L108 28" stroke="#ffb347" stroke-width="1.8"/><path d="M0 4 L108 28" stroke="#ffe0a3" stroke-width=".6"/>
+          <circle cx="109" cy="28" r="4" fill="#ff5a0a"/><circle cx="109" cy="28" r="1.5" fill="#ffe08a"/>
+          <g transform="translate(222,32)"><path d="M-10 16 L0 -12 L10 16Z" fill="#2f7d4f"/><path d="M-8 10 L0 -14 L8 10Z" fill="#3f9a63"/><path d="M-6 4 L0 -16 L6 4Z" fill="#54b57a"/><rect x="-2" y="16" width="4" height="3" fill="#7a4a26"/><circle cx="0" cy="-18" r="1.8" fill="#ffd700"/></g>
+          <g transform="translate(246,22)"><circle r="2.6" fill="#ff5a0a"/><circle r="1" fill="#ffe08a"/><path d="M-5 2 l-2 2 M5 2 l2 2 M-5 -2 l-2 -2 M5 -2 l2 -2" stroke="#ffb347" stroke-width=".7"/></g>
+          <text x="6" y="10" fill="#f2e6d2" font-family="Segoe UI, Arial" font-size="4.6" font-weight="700" letter-spacing="1.2">KYIV · 50.4N 30.5E</text>
+        </svg>
+      </div>
+      <div class="card-body">
+        <div class="meta"><span class="pin">2</span><span class="cc"><i class="flag ua"></i><b>UKRAINE</b> · WAR</span><span class="status confirmed">CONFIRMED</span><span class="src">Kyiv officials, AFP</span></div>
+        <h3>Kyiv hit; a Christmas tree drone strike</h3>
+        <p>Overnight missiles killed two and wounded at least 11 in Kyiv. A drone exploded beside a Zaporizhzhia Christmas tree, hurting five, including a toddler.</p>
+        <div class="why"><b>WHY</b> Russia's winter air war is deepening.</div>
+      </div>
+    </article>
+
 
     <article class="card" style="--field:var(--blue)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#1b2a4a"/>
           <rect x="62" y="14" width="176" height="14" fill="#efe9db"/>
           <rect x="72" y="9" width="156" height="5" fill="#d7d0bf"/>
@@ -350,7 +331,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--blue)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#1f303c"/>
           <rect x="96" y="11" width="28" height="20" rx="2" fill="#b02a26"/>
           <rect x="136" y="8" width="28" height="23" rx="2" fill="#1f4f8f"/>
@@ -371,7 +352,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--green)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#26343c"/>
           <path d="M22 4 l3 4 M52 2 l2 4 M92 5 l3 4 M132 2 l2 4 M172 4 l3 4 M212 1 l2 4 M252 5 l3 4 M282 2 l2 4" stroke="#8fb0bd" stroke-width=".8" opacity=".8"/>
           <rect x="206" y="8" width="26" height="18" fill="#e8e2d4"/><path d="M204 8 l15 -8 15 8z" fill="#a33a2a"/><rect x="216" y="14" width="7" height="12" fill="#5a6b72"/>
@@ -393,7 +374,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--blue)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#2a2340"/>
           <path d="M150 4 C 124 4, 112 15, 112 25 L112 29 L188 29 L188 25 C 188 15, 176 4, 150 4Z" fill="#efe9db"/>
           <rect x="108" y="29" width="84" height="2.5" fill="#d7d0bf"/>
@@ -416,7 +397,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--green)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#3a1d12"/>
           <circle cx="250" cy="9" r="7" fill="#ffb03a"/><circle cx="250" cy="9" r="12" fill="#ffb03a" opacity=".16"/>
           <path d="M0 27 C 40 24, 70 29, 110 26 C 150 23, 190 28, 230 25 L300 24 L300 33 L0 33Z" fill="#7a2617"/>
@@ -438,7 +419,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--green)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#1c2b3a"/>
           <path d="M20 14 C 20 6, 32 2, 42 6 C 48 0, 66 2, 70 10 C 82 10, 86 16, 84 21 L20 21Z" fill="#8d98a3"/>
           <path d="M28 23 l-4 7 h6 l-4 6" stroke="#ffd166" stroke-width="1.5" fill="none"/>
@@ -460,7 +441,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--amber)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#141414"/>
           <path d="M0 24 C 60 24, 80 20, 140 20 L300 20" stroke="#3a3a3a" stroke-width="5" fill="none"/>
           <path d="M0 25 C 60 25, 80 21, 140 21 L300 21" stroke="#6b6b6b" stroke-width=".6" fill="none"/>
@@ -488,7 +469,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--slate)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#161616"/>
           <g stroke="#b3261e" stroke-width="3">
             <path d="M28 8 v14"/><path d="M48 5 v18"/><path d="M68 10 v13"/><path d="M88 4 v16"/><path d="M108 8 v15"/>
@@ -512,7 +493,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--purple)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#1a2438"/>
           <rect x="22" y="6" width="92" height="20" rx="2" fill="#e8e2d4"/><rect x="22" y="6" width="92" height="5" rx="2" fill="#b3261e"/>
           <rect x="30" y="14" width="60" height="2" fill="#8a8274"/><rect x="30" y="19" width="46" height="2" fill="#8a8274"/>
@@ -536,7 +517,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--purple)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#101820"/>
           <path d="M0 24 C 60 24, 80 21, 140 21 L300 21" stroke="#2c3a48" stroke-width="5" fill="none"/>
           <g transform="translate(156,14)">
@@ -560,7 +541,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
     <article class="card" style="--field:var(--blue)">
       <div class="card-scene">
-        <svg viewBox="0 0 300 33" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg viewBox="0 0 300 33" preserveAspectRatio="none" aria-hidden="true">
           <rect width="300" height="33" fill="#2b1913"/>
           <rect x="0" y="26" width="300" height="7" fill="#3a2a20"/>
           <circle cx="56" cy="25" r="6" fill="#0d0d0d"/><circle cx="56" cy="25" r="2.2" fill="#2c2c2c"/>
@@ -591,13 +572,13 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
     </div>
 
     <div class="also">
-      <div class="also-head"><span>Also on 6 December</span><span>24 more stories · each sourced</span></div>
+      <div class="also-head"><span>Also on 6 December</span><span>22 more stories · each sourced</span></div>
       <div class="also-grid">
         <div class="also-item" style="--field:#8c1f1a"><span class="dot"></span><p><b>Sanaa</b> — Saudi-led strikes kill eight in Yemen, Houthi media say; four children died in Saada. <i>Xinhua</i></p></div>
         <div class="also-item" style="--field:#8c1f1a"><span class="dot"></span><p><b>Gaza</b> — Three storms have damaged 103,630 tents, affecting 220,000 displaced people. <i>Anadolu</i></p></div>
         <div class="also-item" style="--field:#a45f00"><span class="dot"></span><p><b>Washington</b> — CIA chief Ratcliffe says Iran's oil revenue will hit zero by year-end. <i>Bloomberg</i></p></div>
         <div class="also-item" style="--field:#1c3d6b"><span class="dot"></span><p><b>Doha</b> — Iran's Araghchi says “some form of dialogue” with Gulf states has begun. <i>Anadolu</i></p></div>
-        <div class="also-item" style="--field:#8c1f1a"><span class="dot"></span><p><b>Riyadh</b> — Saudi air defences intercept a Houthi missile and a drone aimed at the capital. <i>Arab News</i></p></div>
+        
         <div class="also-item" style="--field:#16606a"><span class="dot"></span><p><b>Taiz</b> — A Houthi siege leaves 24,000 tonnes of waste and a 131% rise in cholera cases. <i>Almahriah</i></p></div>
         <div class="also-item" style="--field:#1c3d6b"><span class="dot"></span><p><b>Khartoum</b> — Sudan's army says it respects UN and aid sites after a Nyala drone strike. <i>Anadolu</i></p></div>
         <div class="also-item" style="--field:#8c1f1a"><span class="dot"></span><p><b>Plateau</b> — Gunmen kill more than 50 people in five Nigerian villages, officials say. <i>AFP</i></p></div>
@@ -614,7 +595,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
         <div class="also-item" style="--field:#1c3d6b"><span class="dot"></span><p><b>Canberra</b> — Albanese says he will contest the 2028 election and serve a full term. <i>ABC</i></p></div>
         <div class="also-item" style="--field:#1d5a45"><span class="dot"></span><p><b>Flinders Island</b> — A bushfire has burned 17,200 hectares, over a tenth of the island. <i>ABC</i></p></div>
         <div class="also-item" style="--field:#4b5563"><span class="dot"></span><p><b>New York</b> — Thousands march for chef Jacky Liang, beaten on the subway. <i>AP</i></p></div>
-        <div class="also-item" style="--field:#8c1f1a"><span class="dot"></span><p><b>Washington</b> — The Pentagon needs $45 billion more to refill munitions stocks. <i>Reuters</i></p></div>
+        
         <div class="also-item" style="--field:#4b5563"><span class="dot"></span><p><b>Washington</b> — Nidal Hasan is executed by firing squad for the 2009 Fort Hood shooting. <i>AP</i></p></div>
         <div class="also-item" style="--field:#a45f00"><span class="dot"></span><p><b>London</b> — Brent holds near $90 a barrel as Hormuz attacks keep supply risk high. <i>Reuters</i></p></div>
       </div>
@@ -623,7 +604,7 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 
   <footer class="footer">
     <div>
-      <b>DATE CHECK.</b> 38 stories = 14 cards + 24 also-lines; 8 regions and 14 fields are counted from the same 38. Every item is dated Sunday 6 December 2026 in at least one time zone, or was reported on 6 December by the source named. Left out as earlier: the Fujian tunnel fire (4 Dec), the Mauritania boat sinking (1 Dec), the OpenAI–Anthropic cryptography warning (5 Dec) and the US F-16 crash off Hormuz (4 Dec). <b>STATUS.</b> CONFIRMED = officials or multiple outlets · REPORTED = one outlet · CLAIM = one side's assertion · SCHEDULED = due later · FORECAST = official outlook.
+      <b>DATE CHECK.</b> 36 stories = 14 cards + 22 also-lines; 8 regions and 14 fields are counted from the same 38. Every item is dated Sunday 6 December 2026 in at least one time zone, or was reported on 6 December by the source named. Left out as earlier: the Fujian tunnel fire (4 Dec), the Mauritania boat sinking (1 Dec), the OpenAI–Anthropic cryptography warning (5 Dec) and the US F-16 crash off Hormuz (4 Dec). <b>STATUS.</b> CONFIRMED = officials or multiple outlets · REPORTED = one outlet · CLAIM = one side's assertion · SCHEDULED = due later · FORECAST = official outlook.
     </div>
     <div class="right">
       <b>SOURCES.</b> Xinhua · Times of India · AP · Al Jazeera · RTP · TASS · Anadolu · Bloomberg · Reuters · BBC · F1 · ABC · BoM · weather.com · The Hindu · USGS · Arab News · Dawn · CNBC-TV18 · Indian Express · Times of Israel · PRNewswire · Kontan · Almahriah · Coinglass. All illustrations are original SVG.
@@ -633,6 +614,10 @@ h3{font:700 14.3px/.94 'Arial Narrow',Arial,sans-serif;letter-spacing:-.15px;mar
 </div>
 </body>
 </html>
+
+
+
+
 
 
 
