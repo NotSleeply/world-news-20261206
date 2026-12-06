@@ -43,6 +43,7 @@ const PINS = [
   { n: 10, lon: 54.6, lat: 24.5, detail: true },
   { n: 11, lon: -30, lat: -5 },
   { n: 12, lon: -122.1, lat: 37.4, dx: -20, dy: -10 },
+  { n: 13, lon: 104.1, lat: 30.6, dx: -6, dy: 8 },
 ];
 
 // Inset pins carry hand-placed offsets because Jerusalem and Beirut are
@@ -145,6 +146,7 @@ let page = template.replace(/<div class="card-scene">[\s\S]*?<\/div>/g, () => `<
 if (sceneIndex !== SCENES.length) throw new Error(`expected ${SCENES.length} card scenes, replaced ${sceneIndex}`);
 page = page.replace('{{MAP_SVG}}', worldSvg).replace('{{INSET_SVG}}', insetSvg);
 writeFileSync(join(here, 'page.html'), page);
-console.log('page.html written: world map, detail inset, 12 pins, 12 scenes');
+console.log('page.html written: world map, detail inset, 13 pins, 12 scenes');
+
 
 

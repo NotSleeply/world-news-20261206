@@ -8,7 +8,7 @@ A front page of the world for Sunday 6 December 2026, drawn as HTML, CSS and inl
 
 ## The picture
 
-The page carries a masthead naming the day and a badge counting 36 dated stories across 8 regions and 14 fields: twelve story cards from Israel and The Gambia to the Azores, India, Australia, the US South, Formula 1, Bitcoin, P-256 and the CR450. Six metrics, a six-event UTC timeline, a dot-matrix world map with a Middle East/Europe inset and twelve numbered card pins, 24 further sourced one-liners, and a date-check and sources footer sit around them. Every illustration is original inline SVG; there are no photographs, web fonts or network assets.
+The page carries a masthead naming the day and a badge counting 38 dated stories across 8 regions and 14 fields: thirteen story cards from Israel and The Gambia to the Azores, India, Australia, the US South, Formula 1, Bitcoin, P-256 and the CR450. Six metrics, a six-event UTC timeline, a dot-matrix world map with a Middle East/Europe inset and thirteen numbered card pins, 25 further sourced one-liners, and a date-check and sources footer sit around them. Every illustration is original inline SVG; there are no photographs, web fonts or network assets.
 
 ## Run
 
@@ -37,6 +37,7 @@ The image's footer lists the outlets used. The main ones are Xinhua, Times of In
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
 
 
 
